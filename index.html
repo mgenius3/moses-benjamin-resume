@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moses Benjamin - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+            padding: 40px 20px;
+            line-height: 1.6;
+        }
+
+        .resume {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 40px rgba(0,0,0,0.1);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            color: white;
+            padding: 45px 55px;
+            position: relative;
+        }
+
+        .header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, #666 0%, #999 100%);
+        }
+
+        .name-title {
+            margin-bottom: 20px;
+        }
+
+        .header h1 {
+            font-size: 44px;
+            font-weight: 700;
+            margin-bottom: 5px;
+            letter-spacing: -0.5px;
+        }
+
+        .header .subtitle {
+            font-size: 17px;
+            color: #aaa;
+            font-weight: 300;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            font-size: 13px;
+            color: #ccc;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 0;
+        }
+
+        .sidebar {
+            background: #fafafa;
+            padding: 40px 35px;
+            border-right: 1px solid #e5e5e5;
+        }
+
+        .main {
+            padding: 40px 45px;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #333;
+        }
+
+        .sidebar .section-title {
+            border-bottom-color: #666;
+        }
+
+        .skill-category {
+            margin-bottom: 20px;
+        }
+
+        .skill-category-title {
+            font-size: 13px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .skill-items {
+            font-size: 12px;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .cert-item {
+            font-size: 12px;
+            color: #555;
+            margin-bottom: 6px;
+            padding-left: 12px;
+            position: relative;
+        }
+
+        .cert-item::before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: #999;
+        }
+
+        .education-block {
+            margin-bottom: 15px;
+        }
+
+        .education-block .degree {
+            font-weight: 600;
+            font-size: 13px;
+            color: #1a1a1a;
+            margin-bottom: 3px;
+        }
+
+        .education-block .school {
+            font-size: 12px;
+            color: #666;
+        }
+
+        .experience-item {
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 6px;
+        }
+
+        .project-title {
+            font-weight: 700;
+            font-size: 16px;
+            color: #1a1a1a;
+        }
+
+        .project-date {
+            font-size: 12px;
+            color: #888;
+            font-weight: 500;
+        }
+
+        .tech-stack {
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 10px;
+            font-style: italic;
+        }
+
+        .project-description {
+            font-size: 13px;
+            color: #444;
+            line-height: 1.7;
+        }
+
+        .summary-text {
+            font-size: 13px;
+            color: #444;
+            line-height: 1.8;
+            text-align: justify;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                background: white;
+            }
+            .resume {
+                box-shadow: none;
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+            .sidebar {
+                border-right: none;
+                border-bottom: 1px solid #e5e5e5;
+            }
+            .header {
+                padding: 30px 25px;
+            }
+            .header h1 {
+                font-size: 32px;
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume">
+        <div class="header">
+            <div class="name-title">
+                <h1>Moses Benjamin</h1>
+                <div class="subtitle">Full-Stack Software Engineer</div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-item phone">📱 +2347084579574</div>
+                <div class="contact-item email">📧 benmos16@gmail.com</div>
+                <div class="contact-item github">💻 github.com/mgenius3</div>
+                <div class="contact-item linkedin">💼 linkedin.com/in/moses-benjamin-82b8a7194</div>
+                <div class="contact-item twitter">🐦 twitter.com/mosesbenjamin03</div>
+                <div class="contact-item website">🌐 mosesbenjamin.vercel.app</div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="sidebar">
+                <div class="section">
+                    <h2 class="section-title">Skills</h2>
+                    
+                    <div class="skill-category">
+                        <div class="skill-category-title">Frontend</div>
+                        <div class="skill-items">JavaScript, TypeScript, React.js, Next.js, Tailwind CSS, Bootstrap, shadcn/ui</div>
+                    </div>
+
+                    <div class="skill-category">
+                        <div class="skill-category-title">Backend</div>
+                        <div class="skill-items">Node.js, Python, Rust, Golang, PHP</div>
+                    </div>
+
+                    <div class="skill-category">
+                        <div class="skill-category-title">Mobile</div>
+                        <div class="skill-items">Flutter, React Native</div>
+                    </div>
+
+                    <div class="skill-category">
+                        <div class="skill-category-title">Database</div>
+                        <div class="skill-items">PostgreSQL, MongoDB, MySQL, Redis, TypeORM</div>
+                    </div>
+
+                    <div class="skill-category">
+                        <div class="skill-category-title">Source Control</div>
+                        <div class="skill-items">Git, GitHub, GitLab, Bitbucket</div>
+                    </div>
+
+                    <div class="skill-category">
+                        <div class="skill-category-title">Deployment</div>
+                        <div class="skill-items">Docker, Kubernetes, AWS, Vercel, Render, VPS, cPanel, CI/CD Pipelines</div>
+                    </div>
+
+                    <div class="skill-category">
+                        <div class="skill-category-title">Documentation</div>
+                        <div class="skill-items">Swagger, JSDoc, Postman, GitHub Docs</div>
+                    </div>
+
+                    <div class="skill-category">
+                        <div class="skill-category-title">Other Technologies</div>
+                        <div class="skill-items">WebRTC, AI/ML Integration</div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2 class="section-title">Education</h2>
+                    <div class="education-block">
+                        <div class="degree">BSc Computer Science</div>
+                        <div class="school">University of Benin</div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2 class="section-title">Certifications</h2>
+                    <div class="cert-item">FreeCodeCamp</div>
+                    <div class="cert-item">W3Schools</div>
+                    <div class="cert-item">SoloLearn</div>
+                    <div class="cert-item">University of Benin</div>
+                </div>
+
+                <div class="section">
+                    <h2 class="section-title">Languages</h2>
+                    <div class="skill-items">English (Fluent)</div>
+                </div>
+            </div>
+
+            <div class="main">
+                <div class="section">
+                    <h2 class="section-title">Summary</h2>
+                    <p class="summary-text">
+                        Results-driven Full-Stack Software Engineer with expertise in building scalable web and mobile applications across diverse technology stacks. Proven track record of delivering innovative solutions including healthcare platforms, fintech applications, blockchain wallets, and real-time communication systems. Specializes in developing robust backend architectures and intuitive user interfaces. Adept at leveraging modern frameworks and cloud technologies to create efficient, maintainable solutions that drive business value.
+                    </p>
+                </div>
+
+                <div class="section">
+                    <h2 class="section-title">Professional Experience</h2>
+
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="project-title">Landing Pages for Small Businesses</div>
+                            <div class="project-date">2022 - 2025</div>
+                        </div>
+                        <div class="tech-stack">HTML, CSS, JavaScript, Tailwind CSS</div>
+                        <div class="project-description">
+                            Designed and developed custom landing pages for various small businesses to establish their online presence. Created responsive, conversion-optimized websites with modern UI/UX principles, improving client visibility and customer engagement. Delivered pixel-perfect implementations with fast load times and SEO optimization.
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="project-title">Cosmic Forge</div>
+                            <div class="project-date">2025</div>
+                        </div>
+                        <div class="tech-stack">JavaScript, TypeScript, Next.js, Node.js, TypeORM, PostgreSQL, React Native</div>
+                        <div class="project-description">
+                            Architected and developed a comprehensive healthcare platform enabling seamless appointment booking between patients and doctors. Integrated AI-powered advisory system to provide intelligent patient guidance and medical recommendations. Built responsive web application using Next.js and cross-platform mobile application using React Native, ensuring consistent user experience across devices.
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="project-title">DailyFood</div>
+                            <div class="project-date">2025</div>
+                        </div>
+                        <div class="tech-stack">Flutter</div>
+                        <div class="project-description">
+                            Created a multi-vendor food ordering application allowing users to browse and purchase food items from various stores on a unified platform. Implemented multiple payment methods including card payments and subscription-based services. Designed intuitive UI/UX for seamless ordering experience.
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="project-title">Fidemit Escrow Application</div>
+                            <div class="project-date">2024</div>
+                        </div>
+                        <div class="tech-stack">Flutter</div>
+                        <div class="project-description">
+                            Developed a secure escrow application facilitating trusted transactions between parties. Implemented robust security protocols and payment processing systems to ensure safe and reliable fund transfers with escrow protection mechanisms.
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="project-title">Savett Social Media Platform</div>
+                            <div class="project-date">2024</div>
+                        </div>
+                        <div class="tech-stack">Flutter</div>
+                        <div class="project-description">
+                            Built a location-based social media platform where users can upload and share images and videos based on their geographic location. Implemented geolocation features, media upload functionality, and social networking capabilities to create an engaging community experience.
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="project-title">Davyking Exchange</div>
+                            <div class="project-date">2024</div>
+                        </div>
+                        <div class="tech-stack">Flutter, PHP</div>
+                        <div class="project-description">
+                            Developed a comprehensive exchange platform for VTU top-up services, cryptocurrency purchases, and gift card transactions. Built mobile application using Flutter for customer-facing features and implemented PHP backend for administrative functions, transaction management, and system monitoring.
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="project-title">HD Wallet System</div>
+                            <div class="project-date">2023</div>
+                        </div>
+                        <div class="tech-stack">Rust</div>
+                        <div class="project-description">
+                            Engineered a secure hierarchical deterministic (HD) wallet system for cryptocurrency management. Implemented wallet generation functionality for Ethereum and Bitcoin with robust security protocols for digital asset storage and transaction signing.
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="project-title">Audio/Video Calling System</div>
+                            <div class="project-date">2023</div>
+                        </div>
+                        <div class="tech-stack">Golang, Rust, WebRTC</div>
+                        <div class="project-description">
+                            Built a real-time communication platform leveraging WebRTC technology for high-quality audio and video calling. Utilized Golang and Rust for backend infrastructure to ensure low-latency performance, scalability, and reliable peer-to-peer connections.
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="project-title">AI Automation Solutions</div>
+                            <div class="project-date">2023 - 2025</div>
+                        </div>
+                        <div class="tech-stack">Python</div>
+                        <div class="project-description">
+                            Designed and implemented AI-powered automation systems to streamline business workflows and improve operational efficiency. Developed intelligent solutions for data processing, task automation, and predictive analytics across various business domains.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
